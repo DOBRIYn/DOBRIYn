@@ -8,7 +8,7 @@ I build Telegram apps, bots and websites for small businesses, from the design t
 
 ## Telegram apps
 
-Each app runs inside Telegram, has its own design, and comes with open code and tests. The businesses and customers are made up, so you can press every button.
+Each app runs inside Telegram, has its own design, and comes with open code and tests. The customers and data in the demos are made up, so you can press every button.
 
 <table>
 <tr>
@@ -33,7 +33,7 @@ Materials from the Excel estimate to the delivery: requests, approval, comparing
 <td valign="top">
 <a href="https://github.com/DOBRIYn/telegram-website-admin"><img src="images/baufix-admin-app.jpg" alt="BAU and FIX: a website's admin panel inside Telegram"></a>
 <h3><a href="https://github.com/DOBRIYn/telegram-website-admin">BAU &amp; FIX: a website's admin panel</a></h3>
-A building company answers enquiries, publishes photos of its work and changes prices on the website without leaving Telegram.
+Lets a building company answer enquiries, publish photos of its work and change website prices without leaving Telegram.
 <br><br><a href="https://t.me/baufix_admin_demo_bot">Open in Telegram</a>
 </td>
 </tr>
@@ -69,5 +69,5 @@ TypeScript on Cloudflare Workers, with a database next to the code. Telegram's s
 
 - [BAU & FIX](https://bau-fix.vercel.app/de): website with a price calculator for a building company in Germany
 - [danielpohorilyi.com](https://danielpohorilyi.com/en): my own site
-- [Video portfolio](https://video-portfolio-nu.vercel.app): short videos I edited
+- [Video portfolio](https://video-portfolio-nu.vercel.app): videos I filmed and edited
 - [Break the Dummy](https://www.roblox.com/games/126197431631364/Break-the-Dummy): a game on Roblox
