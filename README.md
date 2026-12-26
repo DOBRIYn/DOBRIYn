@@ -85,13 +85,13 @@ Tap the furniture, it drops into the truck, and the price range changes with eve
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/DOBRIYn/car-detailing-site"><img src="images/car-detailing-site.jpg" alt="Streiflicht: a site for a car detailing workshop"></a>
 <h3><a href="https://github.com/DOBRIYn/car-detailing-site">Streiflicht: car detailing</a></h3>
 The pointer is an inspection lamp that shows the scratches in the paint. Hold it down and polish them away.
 <br><br><a href="https://streiflicht.vercel.app">Open the site</a>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/DOBRIYn/hair-colour-studio-site"><img src="images/hair-colour-site.jpg" alt="Studio Ansatz: a site for a hair colour studio"></a>
 <h3><a href="https://github.com/DOBRIYn/hair-colour-studio-site">Studio Ansatz: hair colour</a></h3>
 Shows how a colour grows out over sixteen weeks and what it costs in a year, then takes the booking.
@@ -99,13 +99,13 @@ Shows how a colour grows out over sixteen weeks and what it costs in a year, the
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/DOBRIYn/wedding-venue-site"><img src="images/wedding-site.jpg" alt="Hof Wetterleuchten: a site for a wedding venue"></a>
-<h3><a href="https://github.com/DOBRIYn/wedding-venue-site">Hof Wetterleuchten: a wedding venue</a></h3>
+<h3><a href="https://github.com/DOBRIYn/wedding-venue-site">Hof Wetter&shy;leuchten: a wedding venue</a></h3>
 What if it rains? One click and the ceremony moves from the meadow into the barn. Free dates, seating plan, one bill.
 <br><br><a href="https://hof-wetterleuchten.vercel.app">Open the site</a>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://bau-fix.vercel.app/en"><img src="images/baufix-site.jpg" alt="BAU and FIX: a website for a building company"></a>
 <h3><a href="https://bau-fix.vercel.app/en">BAU &amp; FIX: a building company</a></h3>
 A website with a price calculator for a building company in Germany, in three languages.
@@ -113,16 +113,16 @@ A website with a price calculator for a building company in Germany, in three la
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://video-portfolio-nu.vercel.app"><img src="images/video-portfolio.jpg" alt="Video portfolio of Daniel Pohorilyi"></a>
 <h3><a href="https://video-portfolio-nu.vercel.app">Video portfolio</a></h3>
 Videos I filmed and edited.
 <br><br><a href="https://video-portfolio-nu.vercel.app">Open the site</a>
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://danielpohorilyi.com/en"><img src="images/portfolio-site.jpg" alt="danielpohorilyi.com"></a>
-<h3><a href="https://danielpohorilyi.com/en">danielpohorilyi.com</a></h3>
-My own site, with all the work in one place.
+<h3><a href="https://danielpohorilyi.com/en">My own site</a></h3>
+daniel&shy;pohorilyi.com, with all the work in one place.
 <br><br><a href="https://danielpohorilyi.com/en">Open the site</a>
 </td>
 </tr>
